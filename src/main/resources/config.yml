@@ -1,0 +1,38 @@
+# ==========================================================
+#  Zombies - Einstellungen
+#  Alle Texte im Plugin nutzen MiniMessage (<red>, <gray>, ...)
+# ==========================================================
+settings:
+  # Wartezeit im Lobby-Countdown
+  countdown-seconds: 20
+  # Startguthaben an Gold
+  start-gold: 500
+  # Anzahl der Runden, die ueberlebt werden muessen
+  max-rounds: 20
+
+  # Zombie-Anzahl pro Runde: base + (runde-1) * per-round + spieler * per-player
+  zombie-base: 6
+  zombie-per-round: 3
+  zombie-per-player: 2
+  # Abstand zwischen zwei Zombie-Spawns (in Ticks, 20 = 1 Sekunde)
+  spawn-interval-ticks: 12
+
+  # Pause zwischen den Runden
+  round-break-seconds: 10
+
+  # Zombie-Lebenspunkte: base-health * typ * (1 + (runde-1) * health-per-round)
+  base-health: 20.0
+  health-per-round: 0.16
+
+  # Niedergeschlagen: Zeit bis zum endgueltigen Tod (Sekunden)
+  bleedout-seconds: 30
+  # Dauer einer Wiederbelebung (Sekunden, wird durch Klasse/Perk verkuerzt)
+  revive-seconds: 3
+  # Jede X-te Runde erscheint ein Boss
+  boss-every-rounds: 5
+  # Schaden der Bomber-Explosion
+  bomber-explosion-damage: 6.0
+
+  # Gold-Belohnung am Ende jeder Runde: base + runde * per-round
+  round-gold: 60
+  round-gold-per-round: 15

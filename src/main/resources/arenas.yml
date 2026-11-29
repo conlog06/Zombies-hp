@@ -1,0 +1,6 @@
+# Arenen werden mit /zombies arena create <name> erstellt.
+# Lobby, Spieler-Spawns und Zombie-Spawns setzt du direkt im Spiel:
+#   /zombies arena lobby <name>
+#   /zombies arena addplayerspawn <name>
+#   /zombies arena addzombiespawn <name>
+arenas: {}

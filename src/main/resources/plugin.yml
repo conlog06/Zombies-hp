@@ -1,0 +1,20 @@
+name: Zombies
+version: 1.0.0
+main: de.conlog06.zombies.ZombiesPlugin
+api-version: '1.21'
+authors: [ conlog06 ]
+description: Hypixel-style Zombies Minigame (Runden, Klassen, Perks, Waffen-Shop)
+
+commands:
+  zombies:
+    description: Zombies Minigame
+    usage: /zombies help
+    aliases: [ z, zomb ]
+
+permissions:
+  zombies.play:
+    description: Erlaubt das Mitspielen
+    default: true
+  zombies.admin:
+    description: Erlaubt Arena-Setup und Admin-Befehle
+    default: op
